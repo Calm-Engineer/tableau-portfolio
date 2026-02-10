@@ -1,6 +1,6 @@
 # 📊 Tableau Data Visualization Portfolio
 
-A collection of Tableau workbooks and dashboards created during the **Data Science with Ajay Yadav** course, covering data visualization fundamentals, advanced charting, joins, relationships, and interactive dashboard design.
+A collection of Tableau workbooks and dashboards created during a **Data Science training program**, covering data visualization fundamentals, advanced charting, joins, relationships, and interactive dashboard design.
 
 ---
 
