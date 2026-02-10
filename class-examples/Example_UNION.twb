@@ -1,0 +1,686 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20251.25.0313.2002                               -->
+<workbook original-version='18.1' source-build='2025.1.0 (20251.25.0313.2002)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Sheet1 (Sales_Data)' inline='true' name='federated.15nid3q0rsacn9131q6zq0b3c2hp' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Sales_Data' name='excel-direct.0chuiec0osmx4w199hbfk0we6zvh'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/Example_Blend_Union_JOIN_RELATIONSHIP/Sales_Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.0chuiec0osmx4w199hbfk0we6zvh' name='Sheet1' table='[Sheet1$]' type='table'>
+          <columns gridOrigin='A1:D5:no:A1:D5:0' header='yes' outcome='6'>
+            <column datatype='integer' name='Sales_ID' ordinal='0' />
+            <column datatype='string' name='Region' ordinal='1' />
+            <column datatype='string' name='Product' ordinal='2' />
+            <column datatype='integer' name='Sales_Amount' ordinal='3' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:D5:no:A1:D5:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sales_ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Sales_ID]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Sales_ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_9A06587554FC4E01B211AA2BE8406D97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Region</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RCA_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_9A06587554FC4E01B211AA2BE8406D97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Product]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Product</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RCA_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_9A06587554FC4E01B211AA2BE8406D97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sales_Amount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Sales_Amount]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Sales_Amount</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_9A06587554FC4E01B211AA2BE8406D97]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Sales Amount' datatype='integer' name='[Sales_Amount]' role='measure' type='quantitative' />
+      <column caption='Sales ID' datatype='integer' name='[Sales_ID]' role='dimension' type='ordinal' />
+      <column caption='Sheet1' datatype='table' name='[__tableau_internal_object_id__].[Sheet1_9A06587554FC4E01B211AA2BE8406D97]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Canada&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Sheet1' id='Sheet1_9A06587554FC4E01B211AA2BE8406D97'>
+            <properties context=''>
+              <relation connection='excel-direct.0chuiec0osmx4w199hbfk0we6zvh' name='Sheet1' table='[Sheet1$]' type='table'>
+                <columns gridOrigin='A1:D5:no:A1:D5:0' header='yes' outcome='6'>
+                  <column datatype='integer' name='Sales_ID' ordinal='0' />
+                  <column datatype='string' name='Region' ordinal='1' />
+                  <column datatype='string' name='Product' ordinal='2' />
+                  <column datatype='integer' name='Sales_Amount' ordinal='3' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Customer_Data' inline='true' name='federated.1sjxwvl0s6et42181hwbr182glfe' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Customer_Data' name='textscan.1q1u0nk0lsleb813waivd1ofjnd9'>
+            <connection class='textscan' directory='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/Example_Blend_Union_JOIN_RELATIONSHIP' filename='Customer_Data.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation all='true' name='Customer_Data.csv+' type='union'>
+          <columns character-set='UTF-8' header='yes' locale='en_CA' separator=','>
+            <column datatype='integer' name='Customer_ID' />
+            <column datatype='string' name='Region' />
+            <column datatype='string' name='Customer_Name' />
+            <column datatype='string' name='Table Name' />
+          </columns>
+          <relation connection='textscan.1q1u0nk0lsleb813waivd1ofjnd9' name='Customer_Data.csv' table='[Customer_Data#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_CA' separator=','>
+              <column datatype='integer' name='Customer_ID' ordinal='0' />
+              <column datatype='string' name='Region' ordinal='1' />
+              <column datatype='string' name='Customer_Name' ordinal='2' />
+            </columns>
+          </relation>
+          <relation connection='textscan.1q1u0nk0lsleb813waivd1ofjnd9' name='Customer_Data.csv1' table='[Customer_Data#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_CA' separator=','>
+              <column datatype='integer' name='Customer_ID' ordinal='0' />
+              <column datatype='string' name='Region' ordinal='1' />
+              <column datatype='string' name='Customer_Name' ordinal='2' />
+            </columns>
+          </relation>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Customer_Data.csv+]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Customer_ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Customer_ID]</local-name>
+            <parent-name>[Customer_Data.csv+]</parent-name>
+            <remote-alias>Customer_ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Customer_Data.csv_C81D48C149AF4AAEBB97F920F62F884A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[Customer_Data.csv+]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Customer_Data.csv_C81D48C149AF4AAEBB97F920F62F884A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Customer_Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Customer_Name]</local-name>
+            <parent-name>[Customer_Data.csv+]</parent-name>
+            <remote-alias>Customer_Name</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Customer_Data.csv_C81D48C149AF4AAEBB97F920F62F884A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Table Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Table Name]</local-name>
+            <parent-name>[Customer_Data.csv+]</parent-name>
+            <remote-alias>Table Name</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Customer_Data.csv_C81D48C149AF4AAEBB97F920F62F884A]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Customer ID' datatype='integer' name='[Customer_ID]' role='dimension' type='ordinal' />
+      <column caption='Customer Name' datatype='string' name='[Customer_Name]' role='dimension' type='nominal' />
+      <column caption='Customer_Data.csv' datatype='table' name='[__tableau_internal_object_id__].[Customer_Data.csv_C81D48C149AF4AAEBB97F920F62F884A]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Canada&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Customer_Data.csv' id='Customer_Data.csv_C81D48C149AF4AAEBB97F920F62F884A'>
+            <properties context=''>
+              <relation all='true' name='Customer_Data.csv+' type='union'>
+                <columns character-set='UTF-8' header='yes' locale='en_CA' separator=','>
+                  <column datatype='integer' name='Customer_ID' />
+                  <column datatype='string' name='Region' />
+                  <column datatype='string' name='Customer_Name' />
+                  <column datatype='string' name='Table Name' />
+                </columns>
+                <relation connection='textscan.1q1u0nk0lsleb813waivd1ofjnd9' name='Customer_Data.csv' table='[Customer_Data#csv]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='en_CA' separator=','>
+                    <column datatype='integer' name='Customer_ID' ordinal='0' />
+                    <column datatype='string' name='Region' ordinal='1' />
+                    <column datatype='string' name='Customer_Name' ordinal='2' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.1q1u0nk0lsleb813waivd1ofjnd9' name='Customer_Data.csv1' table='[Customer_Data#csv]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='en_CA' separator=','>
+                    <column datatype='integer' name='Customer_ID' ordinal='0' />
+                    <column datatype='string' name='Region' ordinal='1' />
+                    <column datatype='string' name='Customer_Name' ordinal='2' />
+                  </columns>
+                </relation>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Employee_Data' inline='true' name='federated.0q3g89t0oanbj51amw02p0qljrna' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Employee_Data' name='semistructpassivestore-direct.1xxhhkq0lmnvx519wdzmd0w04fii'>
+            <connection class='semistructpassivestore-direct' directory='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/Example_Blend_Union_JOIN_RELATIONSHIP' filename='Employee_Data.json' password='' server=''>
+              <semistruct-schemas>
+                <semistruct-schema table='[Employee_Data.json+]'>
+                  <map key='{root}' value='true' />
+                </semistruct-schema>
+                <semistruct-schema table='[Employee_Data.json]'>
+                  <map key='{root}' value='true' />
+                </semistruct-schema>
+              </semistruct-schemas>
+            </connection>
+          </named-connection>
+        </named-connections>
+        <relation all='true' name='Employee_Data.json+' type='union'>
+          <columns>
+            <column datatype='string' name='Table Name' />
+            <column datatype='integer' name='Document Index (generated)' />
+            <column datatype='real' name='Employee_ID' />
+            <column datatype='string' name='Employee_Name' />
+            <column datatype='string' name='Region' />
+          </columns>
+          <relation connection='semistructpassivestore-direct.1xxhhkq0lmnvx519wdzmd0w04fii' name='Employee_Data.json' table='[Employee_Data.json]' type='table' />
+          <relation connection='semistructpassivestore-direct.1xxhhkq0lmnvx519wdzmd0w04fii' name='Employee_Data.json1' table='[Employee_Data.json]' type='table' />
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>Table Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Table Name]</local-name>
+            <parent-name>[Employee_Data.json+]</parent-name>
+            <remote-alias>Table Name</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[Employee_Data.json_F36DDF4236714DFF893A362A8781F4E6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Document Index (generated)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Document Index (generated)]</local-name>
+            <parent-name>[Employee_Data.json+]</parent-name>
+            <remote-alias>Document Index (generated)</remote-alias>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Employee_Data.json_F36DDF4236714DFF893A362A8781F4E6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Employee_ID</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Employee_ID]</local-name>
+            <parent-name>[Employee_Data.json+]</parent-name>
+            <remote-alias>Employee_ID</remote-alias>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Employee_Data.json_F36DDF4236714DFF893A362A8781F4E6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Employee_Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Employee_Name]</local-name>
+            <parent-name>[Employee_Data.json+]</parent-name>
+            <remote-alias>Employee_Name</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[Employee_Data.json_F36DDF4236714DFF893A362A8781F4E6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Region</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[Employee_Data.json+]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[Employee_Data.json_F36DDF4236714DFF893A362A8781F4E6]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column aggregation='Sum' datatype='integer' name='[Document Index (generated)]' role='dimension' type='ordinal'>
+        <desc>
+          <formatted-text>
+            <run>Document Index (generated)</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column aggregation='Sum' caption='Employee ID' datatype='real' name='[Employee_ID]' role='dimension' type='ordinal'>
+        <desc>
+          <formatted-text>
+            <run>Employee_ID</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Employee Name' datatype='string' name='[Employee_Name]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>Employee_Name</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column datatype='string' name='[Region]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>Region</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column datatype='string' name='[Table Name]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>Table Name</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Employee_Data.json' datatype='table' name='[__tableau_internal_object_id__].[Employee_Data.json_F36DDF4236714DFF893A362A8781F4E6]' role='measure' type='quantitative' />
+      <folders-common>
+        <folder name='Employee Data'>
+          <folder-item name='[Document Index (generated)]' type='field' />
+          <folder-item name='[Employee_ID]' type='field' />
+          <folder-item name='[Employee_Name]' type='field' />
+          <folder-item name='[Region]' type='field' />
+          <folder-item name='[Table Name]' type='field' />
+        </folder>
+      </folders-common>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='false' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Canada&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Employee_Data.json' id='Employee_Data.json_F36DDF4236714DFF893A362A8781F4E6'>
+            <properties context=''>
+              <relation all='true' name='Employee_Data.json+' type='union'>
+                <columns>
+                  <column datatype='string' name='Table Name' />
+                  <column datatype='integer' name='Document Index (generated)' />
+                  <column datatype='real' name='Employee_ID' />
+                  <column datatype='string' name='Employee_Name' />
+                  <column datatype='string' name='Region' />
+                </columns>
+                <relation connection='semistructpassivestore-direct.1xxhhkq0lmnvx519wdzmd0w04fii' name='Employee_Data.json' table='[Employee_Data.json]' type='table' />
+                <relation connection='semistructpassivestore-direct.1xxhhkq0lmnvx519wdzmd0w04fii' name='Employee_Data.json1' table='[Employee_Data.json]' type='table' />
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Sales_Data)' name='federated.15nid3q0rsacn9131q6zq0b3c2hp' />
+            <datasource caption='Employee_Data' name='federated.0q3g89t0oanbj51amw02p0qljrna' />
+            <datasource caption='Customer_Data' name='federated.1sjxwvl0s6et42181hwbr182glfe' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0q3g89t0oanbj51amw02p0qljrna'>
+            <column caption='Employee Name' datatype='string' name='[Employee_Name]' role='dimension' type='nominal'>
+              <desc>
+                <formatted-text>
+                  <run>Employee_Name</run>
+                </formatted-text>
+              </desc>
+            </column>
+            <column-instance column='[Employee_Name]' derivation='None' name='[none:Employee_Name:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.15nid3q0rsacn9131q6zq0b3c2hp'>
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column caption='Sales Amount' datatype='integer' name='[Sales_Amount]' role='measure' type='quantitative' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sales_Amount]' derivation='Sum' name='[sum:Sales_Amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.1sjxwvl0s6et42181hwbr182glfe'>
+            <column caption='Customer Name' datatype='string' name='[Customer_Name]' role='dimension' type='nominal' />
+            <column-instance column='[Customer_Name]' derivation='None' name='[none:Customer_Name:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0q3g89t0oanbj51amw02p0qljrna].[none:Employee_Name:nk]' value='105' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0q3g89t0oanbj51amw02p0qljrna].[none:Employee_Name:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.15nid3q0rsacn9131q6zq0b3c2hp].[sum:Sales_Amount:qk]</rows>
+        <cols>([federated.15nid3q0rsacn9131q6zq0b3c2hp].[none:Region:nk] / [federated.1sjxwvl0s6et42181hwbr182glfe].[none:Customer_Name:nk])</cols>
+      </table>
+      <simple-id uuid='{E9927D9D-6E47-420A-9DA5-161DA7D4B70B}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.25' source-height='89'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0q3g89t0oanbj51amw02p0qljrna].[none:Employee_Name:nk]</field>
+            <field>[federated.15nid3q0rsacn9131q6zq0b3c2hp].[none:Region:nk]</field>
+            <field>[federated.1sjxwvl0s6et42181hwbr182glfe].[none:Customer_Name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{7B75B002-2E7C-4379-8340-A3928E600C4E}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Sheet 1' width='192'>
+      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
+      RU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>
