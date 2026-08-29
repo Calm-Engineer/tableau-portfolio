@@ -22,7 +22,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='P1-OfficeSupplies' name='textscan.0w34swt19gra0r13cqz8p0n0gtcf'>
-            <connection class='textscan' directory='C:/Users/PC/Downloads' filename='P1-OfficeSupplies.csv' password='' server='' />
+            <connection class='textscan' directory='../datasets' filename='D1_P1-OfficeSupplies.csv' password='' server='' />
           </named-connection>
         </named-connections>
         <relation connection='textscan.0w34swt19gra0r13cqz8p0n0gtcf' name='P1-OfficeSupplies.csv' table='[P1-OfficeSupplies#csv]' type='table'>
@@ -282,7 +282,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='P1-Long-Term-Unemployment-Statistics' name='excel-direct.1ids0vu1f66skf15593lu1gmdfj9'>
-            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/PC/Downloads/P1-Long-Term-Unemployment-Statistics.xlsx' interpretationMode='0' password='' server='' validate='no' />
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='../datasets/D2_P1-Long-Term-Unemployment-Statistics.xlsx' interpretationMode='0' password='' server='' validate='no' />
           </named-connection>
         </named-connections>
         <relation connection='excel-direct.1ids0vu1f66skf15593lu1gmdfj9' name='Sheet1' table='[Sheet1$]' type='table'>
@@ -399,7 +399,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='P1-OfficeSupplies' name='textscan.1prpyv01wjt7rx153jcls0faknvs'>
-            <connection class='textscan' directory='C:/Users/PC/Downloads' filename='P1-OfficeSupplies.csv' password='' server='' />
+            <connection class='textscan' directory='../datasets' filename='D1_P1-OfficeSupplies.csv' password='' server='' />
           </named-connection>
         </named-connections>
         <relation connection='textscan.1prpyv01wjt7rx153jcls0faknvs' name='P1-OfficeSupplies.csv' table='[P1-OfficeSupplies#csv]' type='table'>

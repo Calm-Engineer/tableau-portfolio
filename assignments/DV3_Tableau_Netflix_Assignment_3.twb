@@ -22,7 +22,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='D3_netflix1' name='textscan.1wzqhhy0gjxumv1abk2611mj7xa0'>
-            <connection class='textscan' directory='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu' filename='D3_netflix1.csv' password='' server='' />
+            <connection class='textscan' directory='../datasets' filename='D3_netflix1.csv' password='' server='' />
           </named-connection>
         </named-connections>
         <relation connection='textscan.1wzqhhy0gjxumv1abk2611mj7xa0' name='D3_netflix1.csv' table='[D3_netflix1#csv]' type='table'>

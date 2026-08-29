@@ -22,7 +22,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='Startups_April14_2025' name='excel-direct.0mwbsmx0sbenbv1gyssgv031p7q7'>
-            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/Startups_April14_2025.xlsx' interpretationMode='0' password='' server='' validate='no' />
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='../datasets/D8_Startups_April14_2025.xlsx' interpretationMode='0' password='' server='' validate='no' />
           </named-connection>
         </named-connections>
         <relation connection='excel-direct.0mwbsmx0sbenbv1gyssgv031p7q7' name='Financials' table='[Financials$]' type='table'>

@@ -20,7 +20,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='Sales_Data' name='excel-direct.0chuiec0osmx4w199hbfk0we6zvh'>
-            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/Example_Blend_Union_JOIN_RELATIONSHIP/Sales_Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='../datasets/Sales_Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
           </named-connection>
         </named-connections>
         <relation connection='excel-direct.0chuiec0osmx4w199hbfk0we6zvh' name='Sheet1' table='[Sheet1$]' type='table'>
@@ -139,7 +139,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='Customer_Data' name='textscan.1q1u0nk0lsleb813waivd1ofjnd9'>
-            <connection class='textscan' directory='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/Example_Blend_Union_JOIN_RELATIONSHIP' filename='Customer_Data.csv' password='' server='' />
+            <connection class='textscan' directory='../datasets' filename='Customer_Data.csv' password='' server='' />
           </named-connection>
         </named-connections>
         <relation all='true' name='Customer_Data.csv+' type='union'>
@@ -269,7 +269,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='Employee_Data' name='semistructpassivestore-direct.1xxhhkq0lmnvx519wdzmd0w04fii'>
-            <connection class='semistructpassivestore-direct' directory='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/Example_Blend_Union_JOIN_RELATIONSHIP' filename='Employee_Data.json' password='' server=''>
+            <connection class='semistructpassivestore-direct' directory='../datasets' filename='Employee_Data.json' password='' server=''>
               <semistruct-schemas>
                 <semistruct-schema table='[Employee_Data.json+]'>
                   <map key='{root}' value='true' />

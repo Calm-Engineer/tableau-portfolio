@@ -25,7 +25,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='P1-AmazingMartEU2' name='excel-direct.09pj4it0dyg7r11g155081n7y7oe'>
-            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/D4_P1-AmazingMartEU2.xlsx' interpretationMode='0' password='' server='' validate='no' />
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='../datasets/D4_P1-AmazingMartEU2.xlsx' interpretationMode='0' password='' server='' validate='no' />
           </named-connection>
         </named-connections>
         <relation join='inner' type='join'>

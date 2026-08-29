@@ -20,7 +20,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='P1-Airline-Comparison' name='excel-direct.0q1bf8w0pblkpb10iaqxh17c0fz6'>
-            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/D5_P1-Airline-Comparison.xlsx' interpretationMode='0' password='' server='' validate='no' />
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='../datasets/D5_P1-Airline-Comparison.xlsx' interpretationMode='0' password='' server='' validate='no' />
           </named-connection>
         </named-connections>
         <relation connection='excel-direct.0q1bf8w0pblkpb10iaqxh17c0fz6' name='Airline2' table='[Airline2$]' type='table'>
@@ -120,7 +120,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='P1-Airline-Comparison' name='excel-direct.1dxo46e0d0nuta192m41y1rqdd17'>
-            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/D5_P1-Airline-Comparison.xlsx' interpretationMode='0' password='' server='' validate='no' />
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='../datasets/D5_P1-Airline-Comparison.xlsx' interpretationMode='0' password='' server='' validate='no' />
           </named-connection>
         </named-connections>
         <relation connection='excel-direct.1dxo46e0d0nuta192m41y1rqdd17' name='Airline1' table='[Airline1$]' type='table'>

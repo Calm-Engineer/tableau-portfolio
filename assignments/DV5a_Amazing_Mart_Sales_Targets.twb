@@ -20,7 +20,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='D4_P1-AmazingMartEU2' name='excel-direct.15zjycy0weff4j140q2x91a8e8fv'>
-            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/D4_P1-AmazingMartEU2.xlsx' interpretationMode='0' password='' server='' validate='no' />
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='../datasets/D4_P1-AmazingMartEU2.xlsx' interpretationMode='0' password='' server='' validate='no' />
           </named-connection>
         </named-connections>
         <relation connection='excel-direct.15zjycy0weff4j140q2x91a8e8fv' name='SalesTargets' table='[SalesTargets$]' type='table'>
@@ -119,7 +119,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='D4_P1-AmazingMartEU2' name='excel-direct.0i92kl317hwdi31eqkrro1r71ps9'>
-            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/D4_P1-AmazingMartEU2.xlsx' interpretationMode='0' password='' server='' validate='no' />
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='../datasets/D4_P1-AmazingMartEU2.xlsx' interpretationMode='0' password='' server='' validate='no' />
           </named-connection>
         </named-connections>
         <relation join='inner' type='join'>

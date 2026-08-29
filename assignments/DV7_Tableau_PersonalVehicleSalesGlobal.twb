@@ -36,7 +36,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='PersonalVehicleSalesGlobal_V2' name='excel-direct.0hlpz2d0ydpr6w1bq58fl059avuc'>
-            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/PersonalVehicleSalesGlobal_V2.xlsx' interpretationMode='0' password='' server='' validate='no' />
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='../datasets/D7a_PersonalVehicleSalesGlobal_V2.xlsx' interpretationMode='0' password='' server='' validate='no' />
           </named-connection>
         </named-connections>
         <_.fcp.ObjectModelEncapsulateLegacy.false...relation connection='excel-direct.0hlpz2d0ydpr6w1bq58fl059avuc' name='PC_REGISTRATIONS_OR_SALES' table='[PC_REGISTRATIONS_OR_SALES$]' type='table'>
@@ -379,7 +379,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='PersonalVehicleSalesGlobal_V2' name='excel-direct.0eja2un19a09381ds1jqd0bzj155'>
-            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/PersonalVehicleSalesGlobal_V2.xlsx' interpretationMode='0' password='' server='' validate='no' />
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='../datasets/D7a_PersonalVehicleSalesGlobal_V2.xlsx' interpretationMode='0' password='' server='' validate='no' />
           </named-connection>
         </named-connections>
         <_.fcp.ObjectModelEncapsulateLegacy.false...relation connection='excel-direct.0eja2un19a09381ds1jqd0bzj155' name='pc_sales' table='[pc_sales$]' type='table'>

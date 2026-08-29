@@ -20,7 +20,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='Sales_Data' name='excel-direct.00bdvoc0uk4vzv1at8s1014hivt4'>
-            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/Example_Blend_Union_JOIN_RELATIONSHIP/Sales_Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='../datasets/Sales_Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
           </named-connection>
         </named-connections>
         <relation connection='excel-direct.00bdvoc0uk4vzv1at8s1014hivt4' name='Sheet1' table='[Sheet1$]' type='table'>
@@ -139,7 +139,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='Employee_Data' name='semistructpassivestore-direct.09itxbk1i1fhy914oic5p0f4f2k6'>
-            <connection class='semistructpassivestore-direct' directory='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/Example_Blend_Union_JOIN_RELATIONSHIP' filename='Employee_Data.json' password='' server=''>
+            <connection class='semistructpassivestore-direct' directory='../datasets' filename='Employee_Data.json' password='' server=''>
               <semistruct-schemas>
                 <semistruct-schema table='[Employee_Data.json]'>
                   <map key='{root}' value='true' />

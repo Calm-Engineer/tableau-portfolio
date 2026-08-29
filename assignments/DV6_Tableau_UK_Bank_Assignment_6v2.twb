@@ -41,7 +41,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='D6_P1-UK-Bank-Customers' name='textscan.161cw9v0bc9cr914o9zhi19ft5n0'>
-            <connection class='textscan' directory='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu' filename='D6_P1-UK-Bank-Customers.csv' password='' server='' />
+            <connection class='textscan' directory='../datasets' filename='D6_P1-UK-Bank-Customers.csv' password='' server='' />
           </named-connection>
         </named-connections>
         <relation connection='textscan.161cw9v0bc9cr914o9zhi19ft5n0' name='D6_P1-UK-Bank-Customers.csv' table='[D6_P1-UK-Bank-Customers#csv]' type='table'>

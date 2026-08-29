@@ -20,10 +20,10 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='Sales_Data' name='excel-direct.1sgh42819b96t81c2xwti1t8gr8w'>
-            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/Example_Blend_Union_JOIN_RELATIONSHIP/Sales_Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='../datasets/Sales_Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
           </named-connection>
           <named-connection caption='Customer_Data' name='textscan.1ybf1wk0lkee3e16lr3t20oxbg6f'>
-            <connection class='textscan' directory='C:/Users/PC/OneDrive/Desktop/Data Science with Ajay Yadav/Tablaeu/Example_Blend_Union_JOIN_RELATIONSHIP' filename='Customer_Data.csv' password='' server='' />
+            <connection class='textscan' directory='../datasets' filename='Customer_Data.csv' password='' server='' />
           </named-connection>
         </named-connections>
         <relation type='collection'>
