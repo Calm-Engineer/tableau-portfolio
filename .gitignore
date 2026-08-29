@@ -6,3 +6,17 @@ desktop.ini
 # Tableau temp files
 *.tmp
 ~*
+
+# Tableau Desktop repository clutter (created when Tableau's
+# "My Tableau Repository" gets pointed at this folder — has shown up both
+# under assignments/ and at the project root depending on the session)
+Datasources/
+Logs/
+Shapes/
+Workbooks/
+Preferences.tps
+assignments/Datasources/
+assignments/Logs/
+assignments/Shapes/
+assignments/Workbooks/
+assignments/Preferences.tps
